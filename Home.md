@@ -4,7 +4,9 @@
 
 ### Pre-requisites
 
-`sudo apt install clang g++ build-essential make mingw-w64 git`
+```
+sudo apt install clang g++ build-essential make mingw-w64 git pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip python python-zmq zlib1g-dev wget curl bsdmainutils automake
+```
 
 
 ### Static build of Qt5
@@ -18,5 +20,14 @@ tar xvf qt-everywhere-src-5.11.2.tar.xz && cd qt-everywhere-src-5.11.2
 
 Configure and build Qt5 statically
 ```
-./configure -static -prefix ~/Qt/5.11.2/static -skip qtconnectivity -skip qtlocation -skip qtmacextras -skip qtpurchasing -skip qtscript -skip qtsensors -skip qtserialbus -skip qtserialport -skip qtspeech -skip qtdatavis3d -skip qtdoc -skip qtcharts -skip qtdeclarative -skip qt3d -skip qtwebengine -skip qtandroidextras -skip qtwebview -skip qtgamepad -skip qtquickcontrols -skip qtquickcontrols2 -skip qtremoteobjects -skip qtwebview -skip qtwebchannel -skip qtwebglplugin -nomake examples -nomake tests -qt-zlib -qt-libpng -qt-xcb -qt-xkbcommon -feature-fontconfig -platform linux-clang -release
+./configure -static -prefix ~/Qt/5.11.2/static -skip qtconnectivity -skip qtlocation -skip qtmacextras -skip qtpurchasing -skip qtscript -skip qtsensors -skip qtserialbus -skip qtserialport -skip qtspeech -skip qtdatavis3d -skip qtdoc -skip qtcharts -skip qtdeclarative -skip qt3d -skip qtwebengine -skip qtandroidextras -skip qtwebview -skip qtgamepad -skip qtquickcontrols -skip qtquickcontrols2 -skip qtremoteobjects -skip qtwebview -skip qtwebchannel -skip qtwebglplugin -nomake examples -nomake tests -qt-zlib -qt-libpng -qt-xcb -qt-xkbcommon -feature-fontconfig -platform linux-clang -release -opensource
+
+make -j$(nproc)
+```
+
+
+## Build MXE (Cross-compiled Qt5 for Windows in Linux)
+```
+mkdir ~/github && cd ~/github
+git clone https://github.com/mxe/mxe.git
 ```

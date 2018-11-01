@@ -5,7 +5,7 @@
 ### Pre-requisites
 
 ```
-sudo apt install clang g++ build-essential make mingw-w64 git pkg-config libc6-dev m4 g++-multilib autoconf libtool-bin ncurses-dev unzip python python-zmq zlib1g-dev wget curl bsdmainutils automake libgl1-mesa-dev libglu1-mesa-dev libfontconfig1-dev autopoint bison flex gperf intltoolize ruby bzip2 7za gdk-pixbuf-csource
+sudo apt install clang g++ build-essential make mingw-w64 git pkg-config libc6-dev m4 g++-multilib autoconf libtool-bin ncurses-dev unzip python python-zmq zlib1g-dev wget curl bsdmainutils automake libgl1-mesa-dev libglu1-mesa-dev libfontconfig1-dev autopoint bison flex gperf intltoolize ruby bzip2 7za gdk-pixbuf-csource libssl-dev
 
 ```
 

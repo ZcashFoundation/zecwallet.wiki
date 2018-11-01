@@ -34,7 +34,7 @@ mkdir ~/github && cd ~/github
 git clone https://github.com/mxe/mxe.git
 cd mxe
 
-make MXE_TARGETS=x86_64-w64-mingw32.static qtbase
+make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase
 ```
 
 ## Build zec-qt-wallet

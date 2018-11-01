@@ -32,12 +32,25 @@ make -j$(nproc) install
 ```
 mkdir ~/github && cd ~/github
 git clone https://github.com/mxe/mxe.git
+cd mxe
+
+make MXE_TARGETS=x86_64-w64-mingw32.static qtbase
 ```
 
 ## Build zec-qt-wallet
 ```
 git clone git@github.com:adityapk00/zec-qt-wallet.git
-~/Qt/5.11.2/static/bin/qmake zec-qt-wallet.pro CONFIG+=release platform=linux-clang
+~/Qt/5.11.2/static/bin/qmake zec-qt-wallet.pro CONFIG+=debug platform=linux-clang
 
 make -j$(nproc)
 ```
+
+## Make release build
+```
+export QT_STATIC=~/Qt/5.11.2/static/
+export MXE_PATH=~/github/mxe/usr/bin/
+
+PREV_VERSION=0.2.5 APP_VERSION=0.2.6 src/scripts/mkrelease.sh
+```
+
+This will put all the windows and linux compiled binaries into the `artifacts` folder

@@ -1,5 +1,3 @@
-# Setting up a build environment.
-
 ## Linux
 
 ### Pre-requisites

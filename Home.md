@@ -1,3 +1,3 @@
-## [Troubleshooting & FAQ](wiki/Troubleshootin-&-FAQ)
+## [Troubleshooting & FAQ](wiki/Troubleshooting-&-FAQ)
 
 ## [Setting up a build environment](wiki/Setting-up-a-build-environment)

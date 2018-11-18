@@ -27,4 +27,5 @@ If you want to connect to a remote zcashd, follow the following steps:
  - Make sure the zcashd on remote node is listening on all interfaces, and not just the localhost interface
  
 
-Support or other questions, please tweet at @zecqtwallet for help.
+## Support or other questions
+Please tweet at @zecqtwallet for help.

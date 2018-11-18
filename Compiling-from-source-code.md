@@ -44,7 +44,7 @@ You need to install the XCode app or the XCode command line tools first, and the
 git clone https://github.com/adityapk00/zec-qt-wallet.git
 cd zec-qt-wallet
 /path/to/qt5/bin/qmake zec-qt-wallet.pro CONFIG+=debug
-make -j$(nproc)
+make 
 
-./zec-qt-wallet
+./zec-qt-wallet.app/Contents/MacOS/zec-qt-wallet
 ```

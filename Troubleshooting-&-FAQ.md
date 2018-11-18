@@ -25,4 +25,4 @@ If you want to connect to a remote zcashd, follow the following steps:
 Note that the easiest way to connect to a remote node is probably to ssh to it with port forwarding (`ssh -L8232:127.0.0.1:8232 user@remotehost`) and set zec-qt-wallet to connect to `localhost:8232`
 
 ## Support or other questions
-Please tweet at @zecqtwallet for help.
+Please tweet at [@zecqtwallet](https://twitter.com/zecqtwallet) for help.

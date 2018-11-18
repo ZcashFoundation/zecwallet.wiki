@@ -1,1 +1,1 @@
-[Troubleshooting & FAQ](wiki/Troubleshooting & FAQ)
+[Troubleshooting & FAQ](wiki/Troubleshootin-&-FAQ)

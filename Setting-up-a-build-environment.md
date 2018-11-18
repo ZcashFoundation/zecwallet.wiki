@@ -16,7 +16,7 @@ sudo apt install bash bison bzip2 flex  gettext git gperf intltool libc6-dev-i38
 ### Static build of Qt5
 Download Qt5 Sources
 ```
-mkdir ~/Qt && cd ~/Qt
+mkdir -p ~/Qt/5.11.2 && cd ~/Qt/5.11.2
 
 wget https://download.qt.io/archive/qt/5.11/5.11.2/single/qt-everywhere-src-5.11.2.tar.xz
 tar xvf qt-everywhere-src-5.11.2.tar.xz && cd qt-everywhere-src-5.11.2

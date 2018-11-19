@@ -31,7 +31,7 @@ make -j$(nproc) install
 ```
 
 
-## Build MXE (Cross-compiled Qt5 for Windows in Linux)
+### Build MXE (Cross-compiled Qt5 for Windows in Linux)
 ```
 mkdir ~/github && cd ~/github
 git clone https://github.com/mxe/mxe.git
@@ -40,7 +40,7 @@ cd mxe
 make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase
 ```
 
-## Build zec-qt-wallet
+### Build zec-qt-wallet
 ```
 git clone git@github.com:adityapk00/zec-qt-wallet.git
 ~/Qt/5.11.2/static/bin/qmake zec-qt-wallet.pro CONFIG+=debug-spec linux-clang
@@ -48,7 +48,7 @@ git clone git@github.com:adityapk00/zec-qt-wallet.git
 make -j$(nproc)
 ```
 
-## Make release build
+### Make release build
 ```
 export QT_STATIC=~/Qt/5.11.2/static/
 export MXE_PATH=~/github/mxe/usr/bin/
@@ -57,3 +57,13 @@ PREV_VERSION=0.2.5 APP_VERSION=0.2.6 src/scripts/mkrelease.sh
 ```
 
 This will put all the windows and linux compiled binaries into the `artifacts` folder
+
+## macOS
+Install Xcode or Xcode Command Line Tools, and then install Qt 5.11
+
+From a terminal:
+```
+cd ~/github/zec-qt-wallet/
+APP_VERSION=0.3.0 src/scripts/mkmacdmg.sh
+```
+This will build the app and package it into a dmg and place it in the `artifacts/` folder

@@ -95,9 +95,9 @@ APP_VERSION=0.3.0 src/scripts/mkmacdmg.sh
 This will build the app and package it into a dmg and place it in the `artifacts/` folder
 
 ## Windows
-Even though zec-qt-wallet for Windows is cross-compiled on Linux, we still need a windows machine to build the installer. The windows installer is built using WiX toolset, so please download that and add it to the system path (both `candle.exe` and `light.exe`)
+Even though zec-qt-wallet for Windows is cross-compiled on Linux, we still need a windows machine to build the installer. The windows installer is built using WiX toolset. Install WiX toolset 3.11.1 from [here](http://wixtoolset.org/releases/). After installation, please add the directory to the system path (both `candle.exe` and `light.exe` are runnable)
 
-In Powershell, run
+To build the installer, in Powershell, run
 ```
 APP_VERSION=0.3.0 src/scripts/mkwininstaller.ps1
 ```

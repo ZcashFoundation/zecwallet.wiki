@@ -48,11 +48,37 @@ git clone git@github.com:adityapk00/zec-qt-wallet.git
 make -j$(nproc)
 ```
 
-### Make release build
+### Compiling zcashd for embedded zcashd
+```
+git clone git@github.com:adityapk00/zcash zcash-linux
+git clone git@github.com:adityapk00/zcash zcash-win
+mkdir -p ~/zcash/artifacts # Built zcashd goes here.
+```
+Note that we create two separate folders, because we're going to compile zcashd for windows and linux. 
+
+*Build zcashd windows*
+```
+cd zcash-win
+./mkreleasewin.sh
+```
+
+*Build zcashd linux*
+```
+cd zcash-linux
+./mkreleaselinux.sh
+```
+
+### Setup Environment
+Add the following paths to your `~/.bashrc`. Remember to add it at the very top, before the interactivity check, because we need these variables even in an ssh shell.
+
 ```
 export QT_STATIC=~/Qt/5.11.2/static/
 export MXE_PATH=~/github/mxe/usr/bin/
+export ZCASH_DIR=~/github/zcash
+```
 
+### Make release build
+```
 PREV_VERSION=0.2.5 APP_VERSION=0.2.6 src/scripts/mkrelease.sh
 ```
 

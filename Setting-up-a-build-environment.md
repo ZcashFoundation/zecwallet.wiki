@@ -101,3 +101,13 @@ To build the installer, in Powershell, run
 ```
 APP_VERSION=0.3.0 src/scripts/mkwininstaller.ps1
 ```
+
+# Running the unified build
+After all these 3 machines have been setup, we can build all the release artifacts (windows, linux, macOS binaries and installers) with one command, triggered from the Windows machine.
+
+(Replace `u1604 `and `macmini` with names of the linux and macOS machines respectively)
+```
+cd ~/github/zec-qt-wallet
+.\src\scripts\dobuild.ps1 -version 0.4.1 -prev 0.4.0 -server u1604s -macserver macmini
+```
+This will build all 3 platforms and their installers, and place everything in the `artifacts` folder on the windows machine.

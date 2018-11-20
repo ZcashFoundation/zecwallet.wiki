@@ -108,6 +108,6 @@ After all these 3 machines have been setup, we can build all the release artifac
 (Replace `u1604 `and `macmini` with names of the linux and macOS machines respectively)
 ```
 cd ~/github/zec-qt-wallet
-.\src\scripts\dobuild.ps1 -version 0.4.1 -prev 0.4.0 -server u1604s -macserver macmini
+.\src\scripts\dobuild.ps1 -version 0.4.1 -prev 0.4.0 -server u1604 -macserver macmini
 ```
 This will build all 3 platforms and their installers, and place everything in the `artifacts` folder on the windows machine.

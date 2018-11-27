@@ -14,4 +14,22 @@ Windows and Mac builds for standalone Qt Linguist are [available here](https://g
 ## Submitting translations
 Once you have updated the translations in the `*.ts` file, please create a pull request for the file. Please remember to "confirm" the translations from the Linguist menu (or remove the "unfinished" tag from XML element, if you are editing manually).
 
-Note that you don't have to translate all the strings. You can do this incrementally, and zec-qt-wallet will use all available translated strings, else fall back to English. 
+Note that you don't have to translate all the strings. You can do this incrementally, and zec-qt-wallet will use all available translated strings, else fall back to English.
+
+## Testing translations
+If you want to test the translations locally, you'll have to compile zec-qt-wallet. Please see [compiling from source](https://github.com/ZcashFoundation/zec-qt-wallet#compiling-from-source) instructions.
+
+Save the linguist file, and then, from a command prompt (remember to replace `ln` with your language code):
+```
+# Compile the translations
+/path/to/qt5/bin/lrelease res/zec_qt_wallet_<ln>.ts
+# Add to the Qt5's base translations
+/path/to/qt5/bin/lconvert -o res/zec_<ln>.qm res/zec_qt_wallet_<ln>.qm /path/to/qt5/translations/qtbase_<ln>.qm
+# Copy to the res folder
+mv res/zec_<ln>.qm res/zec_qt_wallet_<ln>.qm
+```
+
+After this, you can launch your compiled zec-qt-wallet with a LANG environment variable to force zec-qt-wallet to use that language
+```
+LANG=es ./zec-qt-wallet
+```

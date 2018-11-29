@@ -1,8 +1,8 @@
 ## Translating zec-qt-wallet
 
-To help with translations, first clone/fork the `zec-qt-wallet` repository. In the `res/` folder, you will find a number of `*.ts` files which contain the translations. If you don't find your language listed, please file an issue, and your language file will be created.
+To help with translations, first clone/fork the `zec-qt-wallet` repository. In the `res/` folder, you will find a number of `*.ts` files which contain the translations. If you don't find your language listed, please copy the `zec-qt-wallet_template.ts` file and use that.
 
-You can open the `*.ts` file (which is an XML file) and enter the translated strings manually using your favorite text editor, but it might be more productive to use the Qt Linguist tool, which provides a nice UI that has additional context and easily manages the strings for translations.
+You can open the `*.ts` file (which is an XML file) and enter the translated strings manually using your favorite text editor, and enter the translations in the `translation` XML tag. It might be more productive to use the Qt Linguist tool, which provides a nice UI that has additional context and easily manages the strings for translations.
 
 ## Installing and using Qt Linguist
 You can install the Qt open source distribution [from here](http://www.qt.io), and that comes with Qt Linguist. You can launch it by launching `/path/to/Qt5/bin/linguist res/zec_qt_wallet_<language code>.ts`. 

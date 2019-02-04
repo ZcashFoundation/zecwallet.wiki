@@ -43,7 +43,7 @@ mkdir ~/github && cd ~/github
 git clone https://github.com/mxe/mxe.git
 cd mxe
 
-make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase
+make -j$(nproc) MXE_TARGETS=x86_64-w64-mingw32.static qtbase qtwebsockets
 ```
 
 ### Build zec-qt-wallet

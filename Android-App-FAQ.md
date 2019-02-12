@@ -29,6 +29,9 @@ You can also disable connecting over the internet via wormhole.zecqtwallet.com i
 ## What data can the wormhole service see?
 All communication is encrypted end-to-end, so the wormhole service can't see the content of your messages. It can see some meta-data like the IP addresses and date/time stamps.
 
+## Will it always connect via the wormhole service?
+The Android app will first attempt a direct connection each time you open the App. If a direct connection is not possible, it will then attempt to connect via wormhole (if enabled)
+
 ## How can I safely connect over the internet without using the wormhole service?
 You'll need to install a VPN on your home network, so you can VPN into your network from 4G/LTE networks, and then connect directly to your node. I've had great success with [Pi VPN](http://www.pivpn.io/)
 

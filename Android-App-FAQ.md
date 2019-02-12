@@ -4,8 +4,8 @@ Run the custom version of zec-qt-wallet
 
 In order to let your Android phone connect to your desktop, you need to run a special version of zec-qt-wallet. You can download it from the releases page and run the binary for your platform. Note that the regular version of zec-qt-wallet doesn't let you connect your Android phone.
 
-    You can run your standard version of zcashd or let zec-qt-wallet run its embedded zcashd
-    Although everything will work fine on Mainnet, since this is beta software, I recommend you run it on the zcash testnet. Add testnet=1 into your zcash.conf to enable the testnet
+You can run your standard version of zcashd or let zec-qt-wallet run its embedded zcashd.
+Although everything will work fine on Mainnet, since this is beta software, I recommend you run it on the zcash testnet. Add testnet=1 into your zcash.conf to enable the testnet
 
 After your node is synced, go to Apps -> Connect Mobile App to view the connection QR Code
 
@@ -18,6 +18,19 @@ When your phone and your desktop are on the same network (for eg., on your home 
 If your phone is on a different network (If you're connected via 4G/LTE, for example) or if your desktop zec-qt-wallet is behind a firewall, your phone can't directly reach your desktop. In this scenario, your phone and desktop both connect to a service run by zec-qt-wallet (called wormhole.zecqtwallet.com), which routes information between your phone and your desktop
 
 ![](https://github.com/ZcashFoundation/zec-qt-wallet/blob/websockets/res/wormholeconnect.png)
+
+## How can I ensure that only direct connections are enabled?
+This is already the default. If you want to connect over the internet via wormhole.zecqtwallet.com, you will need to opt-in by checking the "Connect over internet" checkbox on the connection page
+
+![](https://github.com/ZcashFoundation/zec-qt-wallet/blob/websockets/res/connectoverinternetcheckbox.png)
+
+You can also disable connecting over the internet via wormhole.zecqtwallet.com in the Android app's settings
+
+## What data can the wormhole service see?
+All communication is encrypted end-to-end, so the wormhole service can't see the content of your messages. It can see some meta-data like the IP addresses and date/time stamps.
+
+## How can I safely connect over the internet without using the wormhole service?
+You'll need to install a VPN on your home network, so you can VPN into your network from 4G/LTE networks, and then connect directly to your node. I've had great success with [Pi VPN](http://www.pivpn.io/)
 
 ## Currently known limitations
 After you download and install the APK, launch the program and scan the QR Code from your desktop to connect the two.

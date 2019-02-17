@@ -105,9 +105,6 @@ This will build the app and package it into a dmg and place it in the `artifacts
 git clone git@github.com:adityapk00/zcash
 cd zcash 
 ./zcutil/build.sh -j$(nproc)
-mkdir artifacts/
-cp src/zcashd artifacts/
-cp src/zcash-cli artifacts/
 ```
 ## Windows
 Even though zec-qt-wallet for Windows is cross-compiled on Linux, we still need a windows machine to build the installer. The windows installer is built using WiX toolset. Install WiX toolset 3.11.1 from [here](http://wixtoolset.org/releases/). After installation, please add the directory to the system path (both `candle.exe` and `light.exe` are runnable)
